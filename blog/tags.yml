@@ -1,0 +1,34 @@
+kubernetes:
+  label: Kubernetes
+  permalink: /kubernetes
+  description: Posts about Kubernetes and container orchestration
+
+devops:
+  label: DevOps
+  permalink: /devops
+  description: CI/CD, infrastructure, and DevOps practices
+
+cloud:
+  label: Cloud
+  permalink: /cloud
+  description: Cloud platforms and services
+
+linux:
+  label: Linux
+  permalink: /linux
+  description: Linux tips and administration
+
+docker:
+  label: Docker
+  permalink: /docker
+  description: Containers and Docker
+
+networking:
+  label: Networking
+  permalink: /networking
+  description: Networking concepts and troubleshooting
+
+til:
+  label: TIL
+  permalink: /til
+  description: Today I learned

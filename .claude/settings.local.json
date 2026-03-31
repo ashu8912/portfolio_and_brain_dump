@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm info:*)",
+      "Bash(npx create-docusaurus@latest . classic --typescript --skip-install)",
+      "Bash(npx create-docusaurus@latest temp-scaffold classic --typescript --skip-install)",
+      "Bash(cp -r temp-scaffold/. /Users/ashughildiyal/Desktop/ashu-brain-dump/)",
+      "Bash(rm -rf temp-scaffold)"
+    ]
+  }
+}

@@ -1,0 +1,111 @@
+.hero {
+  padding: 6rem 0 5rem;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.hero::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: radial-gradient(
+    ellipse at 50% 0%,
+    rgba(61, 107, 142, 0.06) 0%,
+    transparent 70%
+  );
+  pointer-events: none;
+}
+
+[data-theme='dark'] .hero::before {
+  background: radial-gradient(
+    ellipse at 50% 0%,
+    rgba(107, 163, 200, 0.06) 0%,
+    transparent 70%
+  );
+}
+
+.heroInner {
+  max-width: 640px;
+  margin: 0 auto;
+  position: relative;
+}
+
+.greeting {
+  font-size: 1rem;
+  font-weight: 500;
+  color: var(--color-teal);
+  letter-spacing: 0.04em;
+  margin-bottom: 0.5rem;
+}
+
+.title {
+  font-size: 3.2rem;
+  font-weight: 800;
+  letter-spacing: -0.04em;
+  line-height: 1.1;
+  margin-bottom: 0.75rem;
+  background: linear-gradient(135deg, var(--ifm-font-color-base) 60%, var(--ifm-color-primary) 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.subtitle {
+  font-size: 1.15rem;
+  font-weight: 500;
+  color: var(--ifm-color-primary);
+  margin-bottom: 1.25rem;
+  letter-spacing: 0.01em;
+}
+
+.description {
+  font-size: 1.05rem;
+  color: var(--color-text-muted);
+  line-height: 1.7;
+  margin-bottom: 2rem;
+}
+
+.buttons {
+  display: flex;
+  gap: 1rem;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.btnPrimary,
+.btnSecondary {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.7rem 1.6rem;
+  border-radius: 8px;
+  font-weight: 600;
+  font-size: 0.92rem;
+  text-decoration: none;
+  transition: all var(--transition-base);
+}
+
+.btnPrimary {
+  background: var(--ifm-color-primary);
+  color: #fff;
+}
+.btnPrimary:hover {
+  background: var(--ifm-color-primary-dark);
+  color: #fff;
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(61, 107, 142, 0.25);
+}
+
+.btnSecondary {
+  border: 1.5px solid var(--color-border-subtle);
+  color: var(--ifm-font-color-base);
+  background: var(--color-surface-raised);
+}
+.btnSecondary:hover {
+  border-color: var(--ifm-color-primary);
+  color: var(--ifm-color-primary);
+  transform: translateY(-1px);
+}

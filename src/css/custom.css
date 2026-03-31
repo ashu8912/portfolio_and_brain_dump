@@ -1,0 +1,247 @@
+/* ============================================================
+   GOOGLE FONTS
+   ============================================================ */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap');
+
+/* ============================================================
+   LIGHT MODE TOKEN OVERRIDES
+   ============================================================ */
+:root {
+  /* Primary: Slate Blue */
+  --ifm-color-primary: #3D6B8E;
+  --ifm-color-primary-dark: #355E7D;
+  --ifm-color-primary-darker: #315876;
+  --ifm-color-primary-darkest: #284961;
+  --ifm-color-primary-light: #4578A0;
+  --ifm-color-primary-lighter: #4A7EA8;
+  --ifm-color-primary-lightest: #5A8FB8;
+
+  /* Backgrounds */
+  --ifm-background-color: #F8F7F4;
+  --ifm-background-surface-color: #FFFFFF;
+  --ifm-navbar-background-color: #FFFFFF;
+  --ifm-footer-background-color: #1E2329;
+
+  /* Typography */
+  --ifm-font-family-base: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --ifm-font-family-monospace: 'JetBrains Mono', 'Fira Code', 'Cascadia Code', monospace;
+  --ifm-font-size-base: 16px;
+  --ifm-line-height-base: 1.75;
+  --ifm-heading-font-weight: 600;
+  --ifm-font-color-base: #1E2329;
+  --ifm-font-color-secondary: #6E7B8A;
+
+  /* Code */
+  --ifm-code-font-size: 87%;
+  --ifm-code-background: #EFF2F7;
+  --ifm-pre-background: #EFF2F7;
+  --ifm-pre-border-radius: 10px;
+  --ifm-pre-padding: 1.25rem 1.5rem;
+
+  /* Borders */
+  --ifm-global-border-width: 1px;
+  --ifm-color-emphasis-200: #DDE3EC;
+  --ifm-color-emphasis-300: #C8D1DC;
+  --ifm-global-radius: 6px;
+  --ifm-card-border-radius: 12px;
+
+  /* Navbar */
+  --ifm-navbar-height: 64px;
+  --ifm-navbar-shadow: 0 1px 0 var(--ifm-color-emphasis-200);
+  --ifm-navbar-link-color: #3A4048;
+  --ifm-navbar-link-hover-color: #3D6B8E;
+
+  /* Sidebar */
+  --ifm-sidebar-width: 280px;
+
+  /* Links */
+  --ifm-link-color: #3D6B8E;
+  --ifm-link-hover-color: #2E5270;
+
+  /* Custom tokens */
+  --color-teal: #4A8E8A;
+  --color-teal-light: #E8F4F3;
+  --color-surface-raised: #FFFFFF;
+  --color-border-subtle: #DDE3EC;
+  --color-text-muted: #6E7B8A;
+  --transition-base: 0.18s ease;
+
+  --docusaurus-highlighted-code-line-bg: rgba(61, 107, 142, 0.08);
+}
+
+/* ============================================================
+   DARK MODE TOKEN OVERRIDES
+   ============================================================ */
+[data-theme='dark'] {
+  --ifm-color-primary: #6BA3C8;
+  --ifm-color-primary-dark: #5A92B8;
+  --ifm-color-primary-darker: #528AAF;
+  --ifm-color-primary-darkest: #3E6E90;
+  --ifm-color-primary-light: #7CB3D6;
+  --ifm-color-primary-lighter: #85BADB;
+  --ifm-color-primary-lightest: #9BCAE5;
+
+  --ifm-background-color: #1A1D23;
+  --ifm-background-surface-color: #21262D;
+  --ifm-navbar-background-color: #161B22;
+  --ifm-footer-background-color: #0D1117;
+
+  --ifm-font-color-base: #E6EDF3;
+  --ifm-font-color-secondary: #8B949E;
+
+  --ifm-code-background: #161B22;
+  --ifm-pre-background: #161B22;
+  --ifm-color-emphasis-200: #30363D;
+  --ifm-color-emphasis-300: #3D444D;
+
+  --ifm-navbar-link-color: #CDD9E5;
+  --ifm-navbar-link-hover-color: #6BA3C8;
+  --ifm-navbar-shadow: 0 1px 0 #30363D;
+
+  --ifm-link-color: #6BA3C8;
+  --ifm-link-hover-color: #85BADB;
+
+  --color-teal: #5DB5B0;
+  --color-teal-light: #1A2E2D;
+  --color-surface-raised: #21262D;
+  --color-border-subtle: #30363D;
+  --color-text-muted: #8B949E;
+
+  --docusaurus-highlighted-code-line-bg: rgba(107, 163, 200, 0.10);
+}
+
+/* ============================================================
+   BASE
+   ============================================================ */
+*, *::before, *::after { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* ============================================================
+   NAVBAR
+   ============================================================ */
+.navbar {
+  border-bottom: 1px solid var(--color-border-subtle);
+  transition: background var(--transition-base), border-color var(--transition-base);
+}
+.navbar__title {
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  font-size: 1.05rem;
+}
+.navbar__link {
+  font-weight: 500;
+  font-size: 0.93rem;
+  transition: color var(--transition-base);
+}
+.navbar__link--active {
+  color: var(--ifm-color-primary) !important;
+  font-weight: 600;
+}
+
+/* ============================================================
+   SIDEBAR
+   ============================================================ */
+.theme-doc-sidebar-container {
+  border-right: 1px solid var(--color-border-subtle) !important;
+}
+.menu__link {
+  border-radius: var(--ifm-global-radius);
+  font-size: 0.875rem;
+  transition: background var(--transition-base), color var(--transition-base);
+}
+.menu__link--active { font-weight: 600; }
+
+/* ============================================================
+   MARKDOWN / DOCS CONTENT
+   ============================================================ */
+.markdown h1 {
+  font-size: 1.9rem;
+  font-weight: 700;
+  letter-spacing: -0.025em;
+  line-height: 1.25;
+  border-bottom: 1px solid var(--color-border-subtle);
+  padding-bottom: 0.6rem;
+  margin-bottom: 1.5rem;
+}
+.markdown h2 {
+  font-size: 1.35rem;
+  font-weight: 600;
+  letter-spacing: -0.015em;
+  margin-top: 2.5rem;
+}
+.markdown h3 {
+  font-size: 1.1rem;
+  font-weight: 600;
+}
+.markdown a {
+  text-decoration: none;
+  border-bottom: 1px solid rgba(61, 107, 142, 0.3);
+  transition: border-color var(--transition-base);
+}
+.markdown a:hover {
+  border-bottom-color: var(--ifm-link-color);
+}
+
+/* Code blocks */
+.prism-code {
+  font-size: 0.85rem;
+  line-height: 1.65;
+}
+/* Inline code */
+code {
+  border: 1px solid var(--color-border-subtle);
+  padding: 0.12em 0.4em;
+  border-radius: 4px;
+  font-size: 87%;
+}
+/* Admonitions */
+.admonition {
+  border-left-width: 3px;
+  border-radius: 0 var(--ifm-global-radius) var(--ifm-global-radius) 0;
+}
+
+/* ============================================================
+   BLOG
+   ============================================================ */
+.blog-list-page .container { max-width: 860px; }
+
+article.margin-bottom--xl {
+  border: 1px solid var(--color-border-subtle);
+  border-radius: var(--ifm-card-border-radius);
+  padding: 1.75rem;
+  background: var(--color-surface-raised);
+  transition: box-shadow var(--transition-base), border-color var(--transition-base);
+}
+article.margin-bottom--xl:hover {
+  box-shadow: 0 4px 20px rgba(61, 107, 142, 0.09);
+  border-color: var(--ifm-color-primary);
+}
+
+/* ============================================================
+   FOOTER
+   ============================================================ */
+.footer {
+  border-top: 1px solid var(--color-border-subtle);
+}
+.footer__title {
+  font-weight: 600;
+  font-size: 0.78rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--color-text-muted);
+}
+
+/* ============================================================
+   SCROLLBAR (webkit)
+   ============================================================ */
+::-webkit-scrollbar { width: 5px; height: 5px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb {
+  background: var(--color-border-subtle);
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover { background: var(--color-text-muted); }
