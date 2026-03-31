@@ -11,7 +11,12 @@ const config: Config = {
   baseUrl: '/',
 
   onBrokenLinks: 'throw',
-  onBrokenMarkdownLinks: 'warn',
+
+  markdown: {
+    hooks: {
+      onBrokenMarkdownLinks: 'warn',
+    },
+  },
 
   i18n: {
     defaultLocale: 'en',
@@ -22,14 +27,7 @@ const config: Config = {
     [
       'classic',
       {
-        docs: {
-          routeBasePath: 'blogs/kubernetes',
-          path: 'docs',
-          sidebarPath: './sidebars.ts',
-          showLastUpdateTime: true,
-          showLastUpdateAuthor: true,
-          breadcrumbs: true,
-        },
+        docs: false,
         blog: {
           routeBasePath: 'blogs',
           path: 'blog',
@@ -82,12 +80,7 @@ const config: Config = {
           label: 'Blog',
           position: 'left',
         },
-        {
-          type: 'docSidebar',
-          sidebarId: 'kubernetesSidebar',
-          position: 'left',
-          label: 'Kubernetes',
-        },
+
         {
           to: '/contact',
           label: 'Contact',
@@ -108,7 +101,7 @@ const config: Config = {
           items: [
             { label: 'Home', to: '/' },
             { label: 'Blog', to: '/blogs' },
-            { label: 'Kubernetes Notes', to: '/blogs/kubernetes/intro' },
+
           ],
         },
         {
@@ -122,7 +115,7 @@ const config: Config = {
         {
           title: 'More',
           items: [
-            { label: 'RSS Feed', to: '/blogs/rss.xml' },
+            { label: 'RSS Feed', href: 'https://ashughildiyal.cloud/blogs/rss.xml' },
           ],
         },
       ],
@@ -142,12 +135,7 @@ const config: Config = {
         'typescript',
       ],
     },
-    docs: {
-      sidebar: {
-        hideable: true,
-        autoCollapseCategories: true,
-      },
-    },
+
     tableOfContents: {
       minHeadingLevel: 2,
       maxHeadingLevel: 4,

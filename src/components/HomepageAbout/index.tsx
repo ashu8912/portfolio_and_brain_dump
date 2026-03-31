@@ -1,6 +1,6 @@
 import styles from './styles.module.css';
 
-export default function HomepageAbout(): JSX.Element {
+export default function HomepageAbout() {
   return (
     <section className={styles.about}>
       <div className="container">

@@ -1,7 +1,6 @@
-import clsx from 'clsx';
 import styles from './styles.module.css';
 
-export default function HomepageHero(): JSX.Element {
+export default function HomepageHero() {
   return (
     <header className={styles.hero}>
       <div className="container">
@@ -19,8 +18,8 @@ export default function HomepageHero(): JSX.Element {
             <a className={styles.btnPrimary} href="/blogs">
               Read the Blog
             </a>
-            <a className={styles.btnSecondary} href="/blogs/kubernetes/intro">
-              Kubernetes Notes
+            <a className={styles.btnSecondary} href="/contact">
+              Get in Touch
             </a>
           </div>
         </div>

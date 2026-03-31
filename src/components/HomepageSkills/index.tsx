@@ -24,7 +24,7 @@ const skills: Skill[] = [
   },
 ];
 
-export default function HomepageSkills(): JSX.Element {
+export default function HomepageSkills() {
   return (
     <section className={styles.skills}>
       <div className="container">

@@ -15,16 +15,9 @@ const projects: Project[] = [
     tags: ['Docusaurus', 'TypeScript', 'CI/CD'],
     href: 'https://github.com/ashughildiyal/ashu-brain-dump',
   },
-  {
-    title: 'Kubernetes Notes',
-    description:
-      'Structured deep-dives into K8s architecture, networking, storage, security, and workloads.',
-    tags: ['Kubernetes', 'Documentation'],
-    href: '/blogs/kubernetes/intro',
-  },
 ];
 
-export default function HomepageProjects(): JSX.Element {
+export default function HomepageProjects() {
   return (
     <section className={styles.projects}>
       <div className="container">
